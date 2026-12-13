@@ -1,0 +1,1 @@
+fetch('data/historical/world-cups.json').then(r=>r.json()).then(data=>{document.querySelector('#historicalData').innerHTML=data.length?data.map(x=>`<article class="quick-card"><h3>${x.name||x.edition||'Historical record'}</h3><p>${x.champion||'Champion not recorded'}</p></article>`).join(''):'<div class="notice">اطلاعات تاریخی هنوز وارد نشده است.</div>'}).catch(()=>{});
