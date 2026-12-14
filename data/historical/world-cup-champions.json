@@ -1,0 +1,147 @@
+[
+  {
+    "period": 1,
+    "champion": "برزیل",
+    "status": "confirmed"
+  },
+  {
+    "period": 2,
+    "champion": "برزیل",
+    "status": "confirmed"
+  },
+  {
+    "period": 3,
+    "champion": "برزیل",
+    "status": "confirmed"
+  },
+  {
+    "period": 4,
+    "champion": "ارژانتین",
+    "status": "confirmed"
+  },
+  {
+    "period": 5,
+    "champion": "برزیل",
+    "status": "confirmed"
+  },
+  {
+    "period": 6,
+    "champion": "ارژانتین",
+    "status": "confirmed"
+  },
+  {
+    "period": 7,
+    "champion": "ارژانتین",
+    "status": "confirmed"
+  },
+  {
+    "period": 8,
+    "champion": null,
+    "status": "unknown"
+  },
+  {
+    "period": 9,
+    "champion": null,
+    "status": "unknown"
+  },
+  {
+    "period": 10,
+    "champion": "ایران",
+    "status": "confirmed"
+  },
+  {
+    "period": 11,
+    "champion": "کانادا",
+    "status": "confirmed"
+  },
+  {
+    "period": 12,
+    "champion": "عراق",
+    "status": "confirmed"
+  },
+  {
+    "period": 13,
+    "champion": null,
+    "status": "unknown"
+  },
+  {
+    "period": 14,
+    "champion": null,
+    "status": "unknown"
+  },
+  {
+    "period": 15,
+    "champion": "اروبا",
+    "status": "confirmed"
+  },
+  {
+    "period": 16,
+    "champion": null,
+    "status": "unknown"
+  },
+  {
+    "period": 17,
+    "champion": "افریقای جنوبی",
+    "status": "confirmed"
+  },
+  {
+    "period": 18,
+    "champion": "هلند",
+    "status": "confirmed"
+  },
+  {
+    "period": 19,
+    "champion": null,
+    "status": "notHeld"
+  },
+  {
+    "period": 20,
+    "champion": "کلمبیا",
+    "status": "confirmed"
+  },
+  {
+    "period": 21,
+    "champion": "سنگال",
+    "status": "confirmed"
+  },
+  {
+    "period": 22,
+    "champion": "مراکش",
+    "status": "confirmed"
+  },
+  {
+    "period": 23,
+    "champion": "کلمبیا",
+    "status": "workbook"
+  },
+  {
+    "period": 24,
+    "champion": "بنگلادش",
+    "status": "workbookPrizeRecord"
+  },
+  {
+    "period": 25,
+    "champion": "لیتوانی",
+    "status": "workbookPrizeRecord"
+  },
+  {
+    "period": 26,
+    "champion": "اتریش",
+    "status": "workbookPrizeRecord"
+  },
+  {
+    "period": 27,
+    "champion": "برزیل",
+    "status": "workbookPrizeRecord"
+  },
+  {
+    "period": 28,
+    "champion": "هائی تی",
+    "status": "workbookPrizeRecord"
+  },
+  {
+    "period": 29,
+    "champion": "لوکزامبورگ",
+    "status": "workbookPrizeRecord"
+  }
+]
