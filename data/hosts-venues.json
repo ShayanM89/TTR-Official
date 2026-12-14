@@ -1,0 +1,72 @@
+[
+  {
+    "period": 23,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": 0,
+    "openingMatch": "ملی",
+    "hostCountry": "کانادا",
+    "note": "."
+  },
+  {
+    "period": 24,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": 0,
+    "openingMatch": "ملی",
+    "hostCountry": "لوکزامبورگ",
+    "note": "."
+  },
+  {
+    "period": 25,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": ".",
+    "openingMatch": "ملی",
+    "hostCountry": "ایالات متحده",
+    "note": "."
+  },
+  {
+    "period": 26,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": ".",
+    "openingMatch": "ملی",
+    "hostCountry": "کره جنوبی",
+    "note": "میربان اولیه عربستان . به دلیل عدم اجازه در میربانی کشور ذکر شده . میزبان شد"
+  },
+  {
+    "period": 27,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": ".",
+    "openingMatch": "ملی",
+    "hostCountry": "ایتالیا",
+    "note": "."
+  },
+  {
+    "period": 28,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": ".",
+    "openingMatch": "ملی",
+    "hostCountry": "مکزیک",
+    "note": "."
+  },
+  {
+    "period": 29,
+    "tournament": "کل",
+    "city": ".",
+    "venue": "ملی",
+    "capacity": ".",
+    "openingMatch": "ملی",
+    "hostCountry": "ایران (ژاپن)",
+    "note": "بعد از تخلف ایران ، ژاپن جایگزین شد"
+  }
+]

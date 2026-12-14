@@ -1,0 +1,68 @@
+[
+  {
+    "tournament": "24 لوکزامبورگ",
+    "type": "جهانی",
+    "country": "بنگلادش",
+    "place": "قهرمان",
+    "amount": 500000,
+    "allocationDate": "بعد از پایان دوره 24",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 665784220,
+    "note": "."
+  },
+  {
+    "tournament": "ایالات متحده 25",
+    "type": "جهانی",
+    "country": "لیتوانی",
+    "place": "قهرمان",
+    "amount": 1000000,
+    "allocationDate": "بعد از پایان دوره 25",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 963255795,
+    "note": "."
+  },
+  {
+    "tournament": "کره جنوبی 26",
+    "type": "جهانی",
+    "country": "اتریش",
+    "place": "قهرمان",
+    "amount": 1500000,
+    "allocationDate": "بعد از پایان دوره 26",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 998562157,
+    "note": "."
+  },
+  {
+    "tournament": "ایتالیا 27",
+    "type": "جهانی",
+    "country": "برزیل",
+    "place": "قهرمان",
+    "amount": 2500000,
+    "allocationDate": "بعد از پایان دوره 27",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 254986254,
+    "note": "."
+  },
+  {
+    "tournament": "مکزیک 28",
+    "type": "جهانی",
+    "country": "هائی تی",
+    "place": "قهرمان",
+    "amount": 5000000,
+    "allocationDate": "بعد از پایان دوره 28",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 886457926,
+    "note": "."
+  },
+  {
+    "tournament": "ایران (ژاپن) 29",
+    "type": "جهانی",
+    "country": "لوکزامبورگ",
+    "place": "قهرمان",
+    "amount": 7000000,
+    "allocationDate": "بعد از پایان دوره 29",
+    "paymentStatus": "پرداخت شد",
+    "transferNumber": 999685112,
+    "note": "."
+  }
+]

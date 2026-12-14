@@ -1,0 +1,34 @@
+{
+  "sourceFile": "serface of ttr dd.xlsx",
+  "countryCount": 188,
+  "legacyCountryRows23_27": 188,
+  "newCountryRows28_29": 182,
+  "countriesMissingFromNewSheet": [
+    "انتیگوا و باربودا",
+    "ایالات فدرال میکرونزی",
+    "بورکینافاسو",
+    "ترینیداد و توباگو",
+    "فرانسه",
+    "کوزوو"
+  ],
+  "note": "Countries Master covers P23-P27 and is obsolete from P28; COUNTRIES MASTER 2 supplies P28-P29. The website preserves these periods separately and does not infer missing rows as non-participation.",
+  "sourceSheetsUsed": [
+    "Countries Master",
+    "COUNTRIES MASTER 2",
+    "Tournaments",
+    "Sheet1",
+    "Membership Fees",
+    "Fixed Rewards",
+    "Prizes",
+    "Hosts.Venues",
+    "Presidential Election 30-39",
+    "DEBT & PENALTY REGISTRY"
+  ],
+  "sourceLimitations": [
+    "Some country fields in Countries Master are blank.",
+    "Six countries present in Countries Master do not have a row in COUNTRIES MASTER 2.",
+    "The Tournaments sheet contains placeholder values such as 333, 50000 and 70000; they are preserved as source values and not treated as country names or results.",
+    "Country names are kept in the source language; English country-name translations were not supplied in the workbook.",
+    "The workbook does not provide period-30+ competition results; the new official record is therefore empty and ready for future updates."
+  ]
+}

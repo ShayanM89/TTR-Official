@@ -1,0 +1,52 @@
+[
+  {
+    "candidateCode": "T-01",
+    "voteCount": 10,
+    "candidateName": "الکساندر وولف"
+  },
+  {
+    "candidateCode": "T-02",
+    "voteCount": 17,
+    "candidateName": "کارلوس مندوزا"
+  },
+  {
+    "candidateCode": "T-03",
+    "voteCount": 16,
+    "candidateName": "هیروشی تاکامورا"
+  },
+  {
+    "candidateCode": "T-04",
+    "voteCount": 13,
+    "candidateName": "ساموئل اوکورو"
+  },
+  {
+    "candidateCode": "T-05",
+    "voteCount": 11,
+    "candidateName": "لوکاس الوز"
+  },
+  {
+    "candidateCode": "T-06",
+    "voteCount": 17,
+    "candidateName": "ادرین دوبوا"
+  },
+  {
+    "candidateCode": "T-07",
+    "voteCount": 22,
+    "candidateName": "لی وی چنگ"
+  },
+  {
+    "candidateCode": "T-08",
+    "voteCount": 26,
+    "candidateName": "دنیل مک کنزی"
+  },
+  {
+    "candidateCode": "T-09",
+    "voteCount": 18,
+    "candidateName": "مایک اندرسون"
+  },
+  {
+    "candidateCode": "T-10",
+    "voteCount": 17,
+    "candidateName": "عمر بن خالد"
+  }
+]
