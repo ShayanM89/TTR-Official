@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a34">
+  <title>TTR Official | وبگاه رسمی سازمان</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="TTR Official">
+    <span class="brand-mark">TTR<span>★</span></span>
+    <span class="brand-copy"><b>TTR OFFICIAL</b><small data-i18n="subtitle">وبگاه رسمی سازمان تی‌تی‌آر</small></span>
+  </a>
+  <nav class="main-nav">
+    <a class="active" href="index.html" data-i18n="navCountries">کشورها</a>
+    <a href="historical-archive.html" data-i18n="navArchive">آرشیو تاریخی</a>
+    <a href="#about" data-i18n="navAbout">درباره داده‌ها</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="langBtn" type="button">EN</button>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">☼</button>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="eyebrow" data-i18n="eyebrow">TTR ORGANIZATION · OFFICIAL RECORDS</div>
+    <h1 data-i18n="heroTitle">پرونده کشورهای عضو</h1>
+    <p data-i18n="heroText">مرجع اطلاعات کشورها، سوابق مسابقات، عضویت و وضعیت مالی سازمان تی‌تی‌آر.</p>
+    <div class="hero-meta"><span class="live-dot"></span><span data-i18n="periodRule">آرشیو تاریخی: دوره‌های ۱ تا ۲۹ · سوابق رسمی جدید: از دوره ۳۰ به بعد</span></div>
+  </section>
+
+  <section class="stats-grid" id="stats">
+    <article class="stat-card"><span data-i18n="countriesCount">کشورهای ثبت‌شده</span><strong id="countryCount">—</strong><small data-i18n="sourceMaster">بر اساس شیت‌های اصلی کشورها</small></article>
+    <article class="stat-card"><span data-i18n="historicalSpan">بازه آرشیو تاریخی</span><strong>1–29</strong><small data-i18n="historicalLabel">Historical Record</small></article>
+    <article class="stat-card"><span data-i18n="officialSpan">بازه سوابق جدید</span><strong>30+</strong><small data-i18n="officialLabel">Official Record</small></article>
+    <article class="stat-card"><span data-i18n="sourceSheets">شیت‌های اصلی کشور</span><strong>2</strong><small data-i18n="sourceSplit">۲۳–۲۷ و ۲۸–۲۹ به‌صورت جداگانه</small></article>
+  </section>
+
+  <section class="directory">
+    <div class="section-heading">
+      <div><div class="eyebrow" data-i18n="directoryEyebrow">MEMBER DIRECTORY</div><h2 data-i18n="directoryTitle">فهرست کشورها</h2></div>
+      <span class="muted" id="resultCount">—</span>
+    </div>
+    <div class="filters">
+      <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="جست‌وجوی کشور، کد رأی یا قاره..." data-i18n-placeholder="searchPlaceholder"></label>
+      <select id="continentFilter" aria-label="Continent">
+        <option value="" data-i18n="allContinents">همه قاره‌ها</option>
+        <option value="امریکا">آمریکا</option><option value="امریکا">امریکا</option>
+        <option value="اسیا">آسیا</option><option value="اروپا">اروپا</option>
+        <option value="افریقا">آفریقا</option><option value="اقیانوسیه">اقیانوسیه</option>
+      </select>
+      <select id="sortFilter" aria-label="Sort">
+        <option value="name" data-i18n="sortName">ترتیب نام</option>
+        <option value="titles" data-i18n="sortTitles">بیشترین قهرمانی جهانی</option>
+      </select>
+    </div>
+    <div id="countryGrid" class="country-grid"><div class="loading">در حال بارگذاری اطلاعات کشورها…</div></div>
+  </section>
+
+  <section id="countryDetail" class="detail-section hidden" aria-live="polite"></section>
+
+  <section id="about" class="about-panel">
+    <div class="eyebrow" data-i18n="methodEyebrow">DATA POLICY</div>
+    <h2 data-i18n="methodTitle">روش ثبت و تفکیک سوابق</h2>
+    <div class="method-grid">
+      <div><b data-i18n="historicTitle">Historical Record · دوره ۱ تا ۲۹</b><p data-i18n="historicDesc">شیت Countries Master فقط دوره‌های ۲۳ تا ۲۷ را پوشش می‌دهد. شیت COUNTRIES MASTER 2 اطلاعات دوره‌های ۲۸ و ۲۹ را ارائه می‌کند. این دو منبع با حفظ مرز دوره‌ها در پرونده کشور کنار هم قرار گرفته‌اند.</p></div>
+      <div><b data-i18n="officialTitle">Official Record · دوره ۳۰ به بعد</b><p data-i18n="officialDesc">اطلاعات نتایج دوره ۳۰ به بعد در فایل منبع موجود نبود؛ بنابراین این بخش عمداً خالی و آماده ثبت داده‌های آینده است.</p></div>
+    </div>
+    <p class="notice" data-i18n="caveat">موارد خالی به معنی صفر یا عدم حضور نیستند. اطلاعات ناموجود، نامشخص یا دارای نشانه‌های جایگزین، بدون حدس‌زدن حفظ شده‌اند.</p>
+    <div class="footer-links"><a href="data/countries.json">countries.json</a><a href="data/audit.json">گزارش استخراج</a><a href="README.md">راهنمای پروژه</a></div>
+  </section>
+</main>
+<footer class="site-footer"><span>© TTR Organization</span><span data-i18n="footerNote">مرجع رسمی اطلاعات و سوابق سازمان</span></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
